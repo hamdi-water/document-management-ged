@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-GedBanque.Workers.Indexing-cc856dfb-8d6d-4fcc-8c90-f0edf0947c93</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.1" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.0" />
+    <PackageReference Include="OpenSearch.Client" Version="1.8.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GedBanque.Infrastructure\GedBanque.Infrastructure.csproj" />
+    <ProjectReference Include="..\GedBanque.Application\GedBanque.Application.csproj" />
+    <ProjectReference Include="..\GedBanque.Shared\GedBanque.Shared.csproj" />
+  </ItemGroup>
+</Project>
+
